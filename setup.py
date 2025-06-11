@@ -1,5 +1,7 @@
 from setuptools import setup, find_packages
 
+import utils.transport
+import utils.session
 setup(
     name="alumath_group12",  
     version="0.1.2",
